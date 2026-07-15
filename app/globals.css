@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --theme-color: #FFB74D;
+  --bg-gradient: linear-gradient(135deg, #FFB74D 0%, #FFA726 100%);
+  --background: #000000;
+  --foreground: #ffffff;
+}
+
+@theme {
+  --font-sans: var(--font-outfit), sans-serif;
+}
+
+/* Custom Selection style */
+::selection {
+  background-color: #f97316; /* bg-orange-500 */
+  color: #ffffff; /* text-white */
+}
+
+/* Hide / Style Scrollbar for sleek app-like feel */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+html, body {
+  background: var(--bg-gradient);
+  color: var(--foreground);
+  font-family: var(--font-outfit), sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  transition: background 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow-x: hidden;
+}
+
+/* Glassmorphism helpers */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-panel-dark {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
