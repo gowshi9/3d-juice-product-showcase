@@ -34,7 +34,7 @@ export default function HeroSection({ product }: { product: Product }) {
         <h1 className="text-5xl font-extrabold text-white mb-4 drop-shadow-xl">
           {overlay.title}
         </h1>
-        </h1>
+        
         <p className="text-lg text-gray-200 drop-shadow-sm">{overlay.description}</p>
       </div>
     </section>
