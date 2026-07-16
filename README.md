@@ -1,5 +1,8 @@
 # 3D Juice Product Showcase 🌟
 
+## 🔗 Live Demo
+Experience the live 3D interactive showcase here: [https://3d-juice-product-showcase-dbwq.vercel.app/](https://3d-juice-product-showcase-dbwq.vercel.app/)
+
 A premium Next.js (App Router) project that visualises our 3D juice products 🍹 with custom video backgrounds 🎥 and dynamic text overlays ✨.
 
 ## 🎬 Custom Video Backgrounds
